@@ -11,14 +11,15 @@ Expand :point_down: or visit this [page](https://yuanx749.github.io/repositories
 - [master-thesis](https://yuanx749.github.io/master-thesis/) - The code for my master's degree project.
 
 #### Tools
+- [ens-tables](https://yuanx749.github.io/ens-tables/) - Ensembl gene annotation, cross-references and homologs as pandas DataFrames, read from Ensembl's bulk files and cached locally
 - [awesome-bioinformatics-software](https://yuanx749.github.io/awesome-bioinformatics-software/) - A curated directory of bioinformatics software with regularly updated download statistics and GitHub metadata.
 - [py-cdhit](https://yuanx749.github.io/py-cdhit/) - A Python package for CD-HIT, clustering protein or nucleotide sequences.
 - [auto-sphinx-page-action](https://github.com/marketplace/actions/auto-sphinx-page) - GitHub action that creates website using Sphinx.
-- [config-argument-parser](https://yuanx749.github.io/config-argument-parser-docs/) - A package to help automatically create command-line interface from configuration or code.
 
 #### Others
 - [vae-mixin-pytorch](https://yuanx749.github.io/vae-mixin-pytorch/) - Variational autoencoders as mixins.
 - [phasty](https://yuanx749.github.io/phasty/) - A Python interface for PHAST (phylogenetic analysis with space/time models).
+- [config-argument-parser](https://yuanx749.github.io/config-argument-parser-docs/) - A package to help automatically create command-line interface from configuration or code.
 - [complex_systems](https://yuanx749.github.io/complex_systems/) - A Python package for studying complex systems.
 - [deep-vaccine](https://yuanx749.github.io/deep-vaccine/) - Predict multi-epitope vaccine subunit candidates using NLP.
 - [2048-ai-tk](https://yuanx749.github.io/2048-ai-tk/) - 2048 AI in Python with GUI.
@@ -41,14 +42,14 @@ Expand :point_down: or visit this [page](https://yuanx749.github.io/repositories
 - [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) - scikit-learn: machine learning in Python
 - [scipy/scipy](https://github.com/scipy/scipy) - SciPy library main repository
 - [pytorch/pytorch](https://github.com/pytorch/pytorch) - Tensors and Dynamic neural networks in Python with strong GPU acceleration
-- [pyg-team/pytorch_geometric](https://github.com/pyg-team/pytorch_geometric) - Graph Neural Network Library for PyTorch
+- [huggingface/transformers](https://github.com/huggingface/transformers) - 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 <!--  -->
+- [pyg-team/pytorch_geometric](https://github.com/pyg-team/pytorch_geometric) - Graph Neural Network Library for PyTorch
 - [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) - matplotlib: plotting with Python
 - [numpy/numpy](https://github.com/numpy/numpy) - The fundamental package for scientific computing with Python.
-- [huggingface/transformers](https://github.com/huggingface/transformers) - 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
 - [shap/shap](https://github.com/shap/shap) - A game theoretic approach to explain the output of any machine learning model.
-- [probml/pyprobml](https://github.com/probml/pyprobml) - Python code for "Probabilistic Machine learning" book by Kevin Murphy
 - [networkx/networkx](https://github.com/networkx/networkx) - Network Analysis in Python
+- [probml/pyprobml](https://github.com/probml/pyprobml) - Python code for "Probabilistic Machine learning" book by Kevin Murphy
 
 </details>
 
