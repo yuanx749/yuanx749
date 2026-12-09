@@ -11,7 +11,7 @@ Expand :point_down: or visit this [page](https://yuanx749.github.io/repositories
 - [master-thesis](https://yuanx749.github.io/master-thesis/) - The code for my master's degree project.
 
 #### Tools
-- [ens-tables](https://yuanx749.github.io/ens-tables/) - Ensembl gene annotation, cross-references and homologs as pandas DataFrames, read from Ensembl's bulk files and cached locally
+- [enstables](https://yuanx749.github.io/enstables/) - Ensembl gene annotation, cross-references and homologs as pandas DataFrames, read from Ensembl's bulk files and cached locally
 - [awesome-bioinformatics-software](https://yuanx749.github.io/awesome-bioinformatics-software/) - A curated directory of bioinformatics software with regularly updated download statistics and GitHub metadata.
 - [py-cdhit](https://yuanx749.github.io/py-cdhit/) - A Python package for CD-HIT, clustering protein or nucleotide sequences.
 - [auto-sphinx-page-action](https://github.com/marketplace/actions/auto-sphinx-page) - GitHub action that creates website using Sphinx.
